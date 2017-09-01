@@ -21,5 +21,14 @@ Etag: W/"9f-zkcbpUg69f4fz9Yd1UaHDwG7JWA"
 Date: Fri, 01 Sep 2017 15:50:26 GMT
 Via: 1.1 vegur
 
-{"todo":{"_id":"59a97e247f73140011063f21","text":"This is my awesome todo","_creator":"59a977bc7f73140011063f1f","__v":0,"completedAt":null,"completed":false}}%
+{
+    "todo": {
+        "_id": "59a97e247f73140011063f21",
+        "text": "This is my awesome todo",
+        "_creator": "59a977bc7f73140011063f1f",
+        "__v": 0,
+        "completedAt": null,
+        "completed": false
+    }
+}
 ```
