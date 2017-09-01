@@ -1,5 +1,7 @@
 EXAMPLE
 
+This particular route will return **ALL** todos.
+
 
 **REQUEST**
 ```
