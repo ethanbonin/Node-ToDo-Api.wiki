@@ -27,7 +27,9 @@ x-auth : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1OWE4MzAwZmNjMTM1YzAwMT
 Test it out yourself
 
 __Request__
-```curl -H "Content-Type: application/json" -X POST -d '{"email":"WRITE_AN_EMAIL_HERE","password":"abc123"}' -i https://evening-sea-37015.herokuapp.com/users```
+```
+curl -H "Content-Type: application/json" -X POST -d '{"email":"WRITE_AN_EMAIL_HERE","password":"abc123"}' -i https://evening-sea-37015.herokuapp.com/users
+```
 
 
 
